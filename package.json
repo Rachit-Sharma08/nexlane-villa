@@ -1,0 +1,22 @@
+{
+  "name": "nexlane-villa",
+  "version": "0.1.0",
+  "description": "An interactive architectural study of a courtyard villa, built with Three.js by Nexlane Digital.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Rachit Sharma",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/manrope": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "private": true
+}
